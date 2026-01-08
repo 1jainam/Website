@@ -1,0 +1,62 @@
+/* Dashboard Container */
+.dashboard-container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 40px;
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+
+.dashboard-container h2 {
+  font-size: 2rem;
+  color: #0d6efd;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.dashboard-container p {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.dashboard-container button {
+  padding: 12px 28px;
+  background-color: #dc3545;
+  color: #050404;
+  border: none;
+  border-radius: 6px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-top: 20px;
+}
+
+.dashboard-container button:hover {
+  background-color: #a71d2a;
+  transform: translateY(-2px);
+}
+
+.dashboard-card {
+  background-color: #fff;
+  padding: 25px;
+  margin: 20px 10px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}

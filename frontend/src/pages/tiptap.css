@@ -1,0 +1,59 @@
+/* TipTap editor container */
+.editor-container {
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  padding: 10px;
+  background: #fff;
+}
+
+/* Toolbar */
+.editor-toolbar {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.editor-toolbar button {
+  padding: 6px 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  background: #f8f9fa;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.editor-toolbar button:hover {
+  background: #e9ecef;
+}
+
+/* Editable area */
+.ProseMirror {
+  min-height: 200px;
+  outline: none;
+  padding: 10px;
+  font-size: 15px;
+}
+
+/* Content styles */
+.ProseMirror p {
+  margin: 0 0 10px;
+}
+
+.ProseMirror ul,
+.ProseMirror ol {
+  padding-left: 20px;
+}
+
+.ProseMirror img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 10px 0;
+  border-radius: 4px;
+}
+
+/* Placeholder */
+.ProseMirror-focused {
+  outline: none;
+}
